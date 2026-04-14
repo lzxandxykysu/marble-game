@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>弹珠小游戏</title>
+    <link rel="stylesheet" href="marble_game.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>弹珠小游戏</h1>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div class="game-info">
+            <div class="score">得分: <span id="score">0</span></div>
+            <div class="lives">生命: <span id="lives">3</span></div>
+            <div class="game-controls">
+                <button id="startButton">开始游戏</button>
+                <button id="pauseButton">暂停游戏</button>
+                <button id="resetButton">重置游戏</button>
+            </div>
+        </div>
+    </div>
+    <script src="marble_game.js"></script>
+</body>
+</html>
